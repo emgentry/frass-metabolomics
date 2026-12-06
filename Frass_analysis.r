@@ -8,7 +8,7 @@ library(dplyr)
 library(tidyr)
 library(ggplot2)
 
-df <- read.csv('Jactone_combined_output_quant.csv', header = FALSE)
+df <- read.csv('feature_table.csv', header = FALSE)
 df <- t(df)
 df <- as.data.frame(df)
 filenames <- df[[1]]
@@ -18,12 +18,9 @@ df[[1]] <- filenames[-1]
 colnames(df)[1] <- "filename"
 rownames(df) <- NULL
 
-metadata <- fread("Jactone_metadata.tsv", sep="\t", header=TRUE)
+metadata <- fread("metadata.tsv", sep="\t", header=TRUE)
 data <- merge(metadata, df, by.x="filename", by.y="filename")
 data <- data %>% mutate(across(6:last_col(), as.numeric))
-
-# remove blank1b (contaminated blank)
-data <- data %>% filter(filename != "blank1b.mzML")
 
 # blank filter - keep features where the mean in frass is at least 3x the mean in blanks
 frass_mean <- colMeans(data %>% filter(ATTRIBUTE_SAMPLETYPE == "frass") %>% select(-(1:5)))
