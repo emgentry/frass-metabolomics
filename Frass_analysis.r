@@ -161,7 +161,7 @@ permutest(disp_C2, permutations = 999)
 library(forcats)
 library(scales)
 
-df <- read.csv('Jactone_feature_table.csv', header = TRUE, check.names=FALSE)
+df <- read.csv('feature_table.csv', header = TRUE, check.names=FALSE)
 librarymatches <- fread("2acaa47cb3774f8991903fdb14408951-merged_results_with_gnps.tsv", sep="\t", header=TRUE)
 data <- merge(librarymatches, df, by.x="#Scan#", by.y="row ID")
 
@@ -179,7 +179,7 @@ data_subclass <- as.data.frame(data_subclass, stringsAsFactors = FALSE)
 data_subclass <- cbind(filename = rownames(data_subclass), data_subclass)
 rownames(data_subclass) <- NULL
 
-metadata <- fread("Jactone_metadata.tsv", sep="\t", header=TRUE)
+metadata <- fread("metadata.tsv", sep="\t", header=TRUE)
 data <- merge(metadata, data_subclass, by.x="filename", by.y="filename")
 
 data.long <- gather(data = data, key = subclass, value = Abundance, -c(1:5))
