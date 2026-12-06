@@ -1,0 +1,69 @@
+filename	ATTRIBUTE_BULKINGAGENT	ATTRIBUTE_FOODWASTETYPE	ATTRIBUTE_SAMPLETYPE	ATTRIBUTE_Experiment	SAMPLEID
+B1-F.mzML	ceramic_bead	fermented	frass	C	B1-F
+B2-F.mzML	ceramic_bead	fermented	frass	C	B2-F
+B3-F.mzML	ceramic_bead	fermented	frass	C	B3-F
+C1-F.mzML	control	fermented	frass	C	C1-F
+C2-F.mzML	control	fermented	frass	C	C2-F
+C3-F.mzML	control	fermented	frass	C	C3-F
+E1-F.mzML	expanded_clay	fermented	frass	C	E1-F
+E2-F.mzML	expanded_clay	fermented	frass	C	E2-F
+E3-F.mzML	expanded_clay	fermented	frass	C	E3-F
+Fed-BK1.mzML	not applicable	fermented	RFW	C	Fed-BK1
+Fed-BK2.mzML	not applicable	fermented	RFW	C	Fed-BK2
+Fed-BK3.mzML	not applicable	fermented	RFW	C	Fed-BK3
+Fed-RF1.mzML	not applicable	raw	RFW	C	Fed-RF1
+Fed-RF2.mzML	not applicable	raw	RFW	C	Fed-RF2
+Fed-RF3.mzML	not applicable	raw	RFW	C	Fed-RF3
+Feed-PostR.mzML	not applicable	raw	RFW	C	Feed-PostR
+Feed-PreR.mzML	not applicable	raw - preconsumer	RFW	C	Feed-PreR
+K1-F.mzML	plastic_ring	fermented	frass	C	K1-F
+K2-F.mzML	plastic_ring	fermented	frass	C	K2-F
+K3-F.mzML	plastic_ring	fermented	frass	C	K3-F
+QC_1.mzML	not applicable	not applicable	QC	C	not applicable
+QC_2.mzML	not applicable	not applicable	QC	C	not applicable
+QC_3.mzML	not applicable	not applicable	QC	C	not applicable
+RF1-F.mzML	none	raw	frass	C	RF1-F
+RF2-F.mzML	none	raw	frass	C	RF2-F
+RF3-F.mzML	none	raw	frass	C	RF3-F
+17.mzML	not applicable	raw	RFW	B	Fed-RF1
+18.mzML	not applicable	raw	RFW	B	Fed-RF2
+19.mzML	not applicable	raw	RFW	B	Fed-RF3
+20.mzML	not applicable	raw	RFW	B	Fed-RF4
+25.mzML	ceramic_bead	raw	frass	B	B1-F
+26.mzML	ceramic_bead	raw	frass	B	B2-F
+27.mzML	ceramic_bead	raw	frass	B	B3-F
+28.mzML	ceramic_bead	raw	frass	B	B4-F
+33.mzML	plastic_ring	raw	frass	B	K1-F
+34.mzML	plastic_ring	raw	frass	B	K2-F
+35.mzML	plastic_ring	raw	frass	B	K3-F
+36.mzML	plastic_ring	raw	frass	B	K4-F
+41.mzML	control	raw	frass	B	C1-F
+42.mzML	control	raw	frass	B	C2-F
+43.mzML	control	raw	frass	B	C3-F
+44.mzML	control	raw	frass	B	C4-F
+QC1.mzML	not applicable	not applicable	QC	B	not applicable
+QC2.mzML	not applicable	not applicable	QC	B	not applicable
+QC3.mzML	not applicable	not applicable	QC	B	not applicable
+QC4.mzML	not applicable	not applicable	QC	B	not applicable
+QC5.mzML	not applicable	not applicable	QC	B	not applicable
+blank3b.mzML	not applicable	not applicable	blank	B	not applicable
+blank4a.mzML	not applicable	not applicable	blank	B	not applicable
+Blank_8.mzML	not applicable	not applicable	blank	C	not applicable
+Blank_4.mzML	not applicable	not applicable	blank	C	not applicable
+Blank_5.mzML	not applicable	not applicable	blank	C	not applicable
+blank_in.mzML	not applicable	not applicable	blank	B	not applicable
+blank0.mzML	not applicable	not applicable	blank	B	not applicable
+blank2b.mzML	not applicable	not applicable	blank	B	not applicable
+blank_1.mzML	not applicable	not applicable	blank	C	not applicable
+blank_0.mzML	not applicable	not applicable	blank	C	not applicable
+blank00.mzML	not applicable	not applicable	blank	B	not applicable
+Blank_7.mzML	not applicable	not applicable	blank	C	not applicable
+blank1a.mzML	not applicable	not applicable	blank	B	not applicable
+Blank_3.mzML	not applicable	not applicable	blank	C	not applicable
+Blank_out.mzML	not applicable	not applicable	blank	C	not applicable
+blank_out.mzML	not applicable	not applicable	blank	B	not applicable
+blank4b.mzML	not applicable	not applicable	blank	B	not applicable
+blank2a.mzML	not applicable	not applicable	blank	B	not applicable
+blank3a.mzML	not applicable	not applicable	blank	B	not applicable
+Blank_6.mzML	not applicable	not applicable	blank	C	not applicable
+Blank_2.mzML	not applicable	not applicable	blank	C	not applicable
